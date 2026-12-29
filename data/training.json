@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-02",
+  "updated_at": "2026-12-29",
 
   "athlete": {
     "name": "Manuel",
@@ -56,9 +56,9 @@
     { "id": "base-4x8",    "label": "Build: 4×8 (short — trip)",       "start": "2026-09-14", "end": "2026-09-25", "status": "done" },
     { "id": "turkey",      "label": "Turkey with mom",                 "start": "2026-09-26", "end": "2026-10-08", "status": "done", "kind": "break" },
     { "id": "return-ramp", "label": "Return ramp → 10K race",          "start": "2026-10-09", "end": "2026-11-01", "status": "done" },
-    { "id": "tempo-1",     "label": "Tempo block 1 (2×12 → 25 min)",   "start": "2026-11-02", "end": "2026-11-29", "status": "current" },
-    { "id": "tempo-2",     "label": "Tempo block 2 (→ 30–35 min)",     "start": "2026-11-30", "end": "2026-12-20", "status": "planned" },
-    { "id": "holiday",     "label": "Holiday deload",                  "start": "2026-12-21", "end": "2027-01-03", "status": "planned", "kind": "break" },
+    { "id": "tempo-1",     "label": "Tempo block 1 (2×12 → 25 min)",   "start": "2026-11-02", "end": "2026-11-29", "status": "done" },
+    { "id": "tempo-2",     "label": "Tempo block 2 (→ 30–35 min)",     "start": "2026-11-30", "end": "2026-12-20", "status": "done" },
+    { "id": "holiday",     "label": "Holiday deload",                  "start": "2026-12-21", "end": "2027-01-03", "status": "current", "kind": "break" },
     { "id": "london-build","label": "London build (16 weeks)",         "start": "2027-01-04", "end": "2027-04-25", "status": "planned", "highlight": true }
   ],
 
@@ -77,20 +77,20 @@
     { "start": "2026-10-05", "km": 6.4,  "phase_id": "turkey",     "type": "break",  "highlight": "Back home Oct 11" },
     { "start": "2026-10-12", "km": 28.1, "phase_id": "return-ramp", "type": "ramp" },
     { "start": "2026-10-19", "km": 23.5, "phase_id": "return-ramp", "type": "ramp" },
-    { "start": "2026-10-26", "km": 27.4, "phase_id": "return-ramp", "type": "race",  "highlight": "10K race — 48:37" }
+    { "start": "2026-10-26", "km": 27.4, "phase_id": "return-ramp", "type": "race",  "highlight": "10K race — 48:37" },
+    { "start": "2026-11-02", "km": 4.3, "phase_id": "tempo-1", "type": "build" },
+    { "start": "2026-11-09", "km": 38.2, "phase_id": "tempo-1", "type": "build" },
+    { "start": "2026-11-16", "km": 40.1, "phase_id": "tempo-1", "type": "build", "highlight": "First 40 km week since September" },
+    { "start": "2026-11-23", "km": 27.5, "phase_id": "tempo-1", "type": "deload" },
+    { "start": "2026-11-30", "km": 19.7, "phase_id": "tempo-2", "type": "build" },
+    { "start": "2026-12-07", "km": 15.0, "phase_id": "tempo-2", "type": "build" },
+    { "start": "2026-12-14", "km": 19.0, "phase_id": "tempo-2", "type": "build" },
+    { "start": "2026-12-21", "km": 9.8, "phase_id": "holiday", "type": "break" }
   ],
 
   "future_plan": {
     "note": "Targets, not commitments. Everything after the Sep 10 checkpoint is provisional — paces get re-priced there, and volumes flex with life. The London build (Jan 4+) gets planned in December and appended then.",
     "weeks": [
-      { "start": "2026-11-02", "km_target": 45, "type": "build",  "phase_id": "tempo-1",     "quality": "Tempo 2×12 min @ race-priced threshold, 2:00 float", "long_run_km": 16, "note": "Post-race recovery early week" },
-      { "start": "2026-11-09", "km_target": 50, "type": "build",  "phase_id": "tempo-1",     "quality": "Tempo 2×15 min", "long_run_km": 18 },
-      { "start": "2026-11-16", "km_target": 52, "type": "build",  "phase_id": "tempo-1",     "quality": "Tempo 20–25 min continuous", "long_run_km": 20 },
-      { "start": "2026-11-23", "km_target": 33, "type": "deload", "phase_id": "tempo-1",     "quality": "Optional short tempo", "long_run_km": 13 },
-      { "start": "2026-11-30", "km_target": 52, "type": "build",  "phase_id": "tempo-2",     "quality": "Tempo 25–28 min", "long_run_km": 21 },
-      { "start": "2026-12-07", "km_target": 54, "type": "build",  "phase_id": "tempo-2",     "quality": "Tempo 30 min", "long_run_km": 22 },
-      { "start": "2026-12-14", "km_target": 55, "type": "build",  "phase_id": "tempo-2",     "quality": "Tempo 30–35 min; long run may take MP-flavored finish", "long_run_km": 24, "note": "Volume cap week — the base phase peak" },
-      { "start": "2026-12-21", "km_target": 30, "type": "break",  "phase_id": "holiday",     "quality": null, "long_run_km": 13, "note": "Holiday deload — earned" },
       { "start": "2026-12-28", "km_target": 36, "type": "break",  "phase_id": "holiday",     "quality": "Strides + one light tempo touch", "long_run_km": 16, "note": "Reset week; December checkpoint prices the London build" },
       { "start": "2027-01-04", "km_target": null, "type": "build", "phase_id": "london-build", "quality": "Planned in December", "long_run_km": null, "note": "The 16 weeks begin." }
     ]
@@ -157,7 +157,32 @@
     { "date": "2026-10-28", "distance_km": 5.65,  "pace_s_per_km": 412, "avg_hr": 153.5, "ef": 0.949, "kind": "easy",     "note": "Race week — legs heavy, HR up at an easy pace" },
     { "date": "2026-10-29", "distance_km": 5.68,  "pace_s_per_km": 453, "avg_hr": 138.5, "ef": 0.956, "kind": "easy",     "note": "Deliberately slow, three days out" },
     { "date": "2026-10-31", "distance_km": 4.21,  "pace_s_per_km": 442, "avg_hr": 129.0, "ef": 1.052, "kind": "recovery", "note": "Day-before shakeout — 129 bpm, the lowest average in the file" },
-    { "date": "2026-11-01", "distance_km": 10.17, "pace_s_per_km": 292, "avg_hr": 191.2, "ef": 1.075, "kind": "race",     "note": "10K race, Carrera ESPN. Plus a 1.66 km warmup beforehand. Held out of the easy-run EF progression." }
+    { "date": "2026-11-01", "distance_km": 10.17, "pace_s_per_km": 292, "avg_hr": 191.2, "ef": 1.075, "kind": "race",     "note": "10K race, Carrera ESPN. Plus a 1.66 km warmup beforehand. Held out of the easy-run EF progression." },
+    { "date": "2026-11-04", "distance_km": 4.31, "pace_s_per_km": 419, "avg_hr": 136.1, "ef": 1.052, "kind": "easy", "note": "First run after the 10K" },
+    { "date": "2026-11-09", "distance_km": 7.02, "pace_s_per_km": 414, "avg_hr": 135.4, "ef": 1.069, "kind": "easy" },
+    { "date": "2026-11-10", "distance_km": 6.21, "pace_s_per_km": 412, "avg_hr": 135.9, "ef": 1.072, "kind": "easy" },
+    { "date": "2026-11-11", "distance_km": 7.43, "pace_s_per_km": 408, "avg_hr": 139.4, "ef": 1.054, "kind": "easy" },
+    { "date": "2026-11-13", "distance_km": 6.78, "pace_s_per_km": 353, "avg_hr": 158.6, "ef": 1.073, "kind": "steady", "note": "Ran above easy — 5:53/km, HR peaked at 184. Held out of the easy-run EF progression." },
+    { "date": "2026-11-15", "distance_km": 10.72, "pace_s_per_km": 382, "avg_hr": 143.6, "ef": 1.093, "kind": "easy" },
+    { "date": "2026-11-16", "distance_km": 6.46, "pace_s_per_km": 388, "avg_hr": 135.0, "ef": 1.146, "kind": "easy" },
+    { "date": "2026-11-17", "distance_km": 7.01, "pace_s_per_km": 397, "avg_hr": 141.5, "ef": 1.068, "kind": "easy" },
+    { "date": "2026-11-19", "distance_km": 5.63, "pace_s_per_km": 396, "avg_hr": 145.1, "ef": 1.044, "kind": "easy" },
+    { "date": "2026-11-20", "distance_km": 6.01, "pace_s_per_km": 324, "avg_hr": 170.1, "ef": 1.088, "kind": "steady", "note": "Hard run in Megablasts — 5:24/km, HR peaked at 193, fastest km 4:54. Held out of the easy-run EF progression." },
+    { "date": "2026-11-22", "distance_km": 15.02, "pace_s_per_km": 391, "avg_hr": 143.7, "ef": 1.067, "kind": "long", "note": "Longest run since September, with 77 m of climbing" },
+    { "date": "2026-11-26", "distance_km": 3.42, "pace_s_per_km": 531, "avg_hr": 128.6, "ef": null, "kind": "recovery", "note": "No elevation recorded, probably a treadmill. EF left out because the distance may not be comparable." },
+    { "date": "2026-11-27", "distance_km": 7.76, "pace_s_per_km": 374, "avg_hr": 141.7, "ef": 1.131, "kind": "easy" },
+    { "date": "2026-11-28", "distance_km": 5.69, "pace_s_per_km": 362, "avg_hr": 151.4, "ef": 1.094, "kind": "easy" },
+    { "date": "2026-11-29", "distance_km": 10.64, "pace_s_per_km": 410, "avg_hr": 139.0, "ef": 1.052, "kind": "easy", "note": "Hilly Chapultepec route — 86 m of climbing at 139 bpm" },
+    { "date": "2026-12-01", "distance_km": 6.14, "pace_s_per_km": 397, "avg_hr": 137.3, "ef": 1.1, "kind": "easy" },
+    { "date": "2026-12-03", "distance_km": 8.03, "pace_s_per_km": 370, "avg_hr": 148.3, "ef": 1.093, "kind": "easy" },
+    { "date": "2026-12-04", "distance_km": 5.48, "pace_s_per_km": 382, "avg_hr": 140.7, "ef": 1.115, "kind": "easy" },
+    { "date": "2026-12-08", "distance_km": 7.01, "pace_s_per_km": 393, "avg_hr": 138.7, "ef": 1.101, "kind": "easy" },
+    { "date": "2026-12-10", "distance_km": 8.03, "pace_s_per_km": 379, "avg_hr": 146.2, "ef": 1.083, "kind": "easy" },
+    { "date": "2026-12-14", "distance_km": 5.02, "pace_s_per_km": 402, "avg_hr": 140.8, "ef": 1.059, "kind": "easy" },
+    { "date": "2026-12-16", "distance_km": 4.81, "pace_s_per_km": 375, "avg_hr": 155.9, "ef": 1.027, "kind": "steady", "note": "Progression run — finished well above easy, HR peaked at 178. Held out of the easy-run EF progression." },
+    { "date": "2026-12-17", "distance_km": 9.16, "pace_s_per_km": 390, "avg_hr": 144.7, "ef": 1.063, "kind": "easy" },
+    { "date": "2026-12-21", "distance_km": 5.23, "pace_s_per_km": 388, "avg_hr": 146.3, "ef": 1.056, "kind": "easy" },
+    { "date": "2026-12-24", "distance_km": 4.62, "pace_s_per_km": 392, "avg_hr": 143.1, "ef": 1.07, "kind": "easy" }
   ],
 
   "quality_sessions": [
@@ -232,6 +257,15 @@
       "avg_rep_hr": 181.4,
       "relative_effort": 126,
       "note": "Rep length steps 6:00 → 8:00 — 32 minutes of work, up from 24. Reps 4:39/4:39/4:43/4:37, holding exactly where 4×6 #3 left the pace, at 181 bpm rather than 179. Megablasts."
+    },
+    {
+      "date": "2026-12-29",
+      "label": "4×4 alternating",
+      "structure": "15:00 warmup, then 4 × (6:00 steady ~5:56 + 4:00 fast ~4:58)",
+      "avg_rep_pace_s_per_km": 298,
+      "avg_rep_hr": 180.5,
+      "relative_effort": 124,
+      "note": "First lapped workout since Sep 15. Fast reps 4:54/4:56/5:06/4:56, averaging 4:58; HR 176/182/180/185. The 6:00 blocks held 5:55–5:57 while their HR climbed 163 → 174. Street stops during some reps, including about a minute in rep 1. Not a like-for-like with the threshold blocks: slower reps, but steady running instead of rest between them."
     }
   ],
 
