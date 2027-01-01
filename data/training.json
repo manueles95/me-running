@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-31",
 
   "athlete": {
     "name": "Manuel",
@@ -182,7 +182,8 @@
     { "date": "2026-12-16", "distance_km": 4.81, "pace_s_per_km": 375, "avg_hr": 155.9, "ef": 1.027, "kind": "steady", "note": "Progression run — finished well above easy, HR peaked at 178. Held out of the easy-run EF progression." },
     { "date": "2026-12-17", "distance_km": 9.16, "pace_s_per_km": 390, "avg_hr": 144.7, "ef": 1.063, "kind": "easy" },
     { "date": "2026-12-21", "distance_km": 5.23, "pace_s_per_km": 388, "avg_hr": 146.3, "ef": 1.056, "kind": "easy" },
-    { "date": "2026-12-24", "distance_km": 4.62, "pace_s_per_km": 392, "avg_hr": 143.1, "ef": 1.07, "kind": "easy" }
+    { "date": "2026-12-24", "distance_km": 4.62, "pace_s_per_km": 392, "avg_hr": 143.1, "ef": 1.07, "kind": "easy" },
+    { "date": "2026-12-31", "distance_km": 7.02, "pace_s_per_km": 401, "avg_hr": 147.3, "ef": 1.016, "kind": "easy" }
   ],
 
   "quality_sessions": [
